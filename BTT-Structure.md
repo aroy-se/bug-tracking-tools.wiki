@@ -24,3 +24,10 @@
 * Fetch User by Name
 * Update User Details
 * Delete User record by Id
+
+## Bug/Defects Module
+* Home page
+ * * Search a Bug by Bug-Id 
+ * * Search all Bugs by Bug Title
+* Report a bug page
+* View a Bug - Bug Details Page
