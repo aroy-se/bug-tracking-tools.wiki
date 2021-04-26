@@ -11,10 +11,10 @@
 ## Database Creation and setup 
 * DB Connection MongoClient - localhost only as of now
 * Database creation
-* * Database name: btt
-* * Collection name
-* * * For user: user_details
-* * * For bug data: bug details
+ * Database name: btt
+ * Collection name
+  * For user: user_details
+  * For bug data: bug details
 
 ## User module[No restriction as of now]
 * User Registration
