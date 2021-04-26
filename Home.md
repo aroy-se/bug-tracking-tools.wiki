@@ -14,7 +14,7 @@ OR
 # Pull from specific branch 
 git pull REMOTE-NAME BRANCH-NAME 
 
-# Do some code changes and index all the changes into your local git 
+# Do some code changes and index all into your local git 
 > git add . 
 
 # Commit your changes with comment 
