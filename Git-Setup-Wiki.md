@@ -12,7 +12,7 @@ OR
 > git checkout -b <branch-name> 
 
 # Pull from specific branch 
-git pull REMOTE-NAME BRANCH-NAME 
+git pull <REMOTE-NAME> <BRANCH-NAME> 
 
 # Do some code changes and index all into your local git 
 > git add . 
@@ -31,3 +31,5 @@ git pull REMOTE-NAME BRANCH-NAME
 --- Go to the user .ssh directory and copy the id_rsa.pub content 
 --- Paste the content into your Github account: Account > settings > ssh key & GPG key > click on new ssh key 
 --- Paste the item into the Key section and give any title as your wish. 
+
+
