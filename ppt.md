@@ -1,0 +1,1 @@
+![](C:\Users\royabhix\OneDrive - Intel Corporation\Documents\Altran\Web-Development\_Assignments\49911\POC\POC-Content\btt-ppt-p1.png)
