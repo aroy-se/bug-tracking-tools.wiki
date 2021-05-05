@@ -126,7 +126,7 @@
 * (+) End User ACCESS 
 * Future scope: Email/SMS notification to user
  
-###  Developer level-2) 
+###  Developer (level-2) 
 * Issue assign to another developer
 * change to right component based on the analysis
 * Priority change
