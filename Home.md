@@ -110,6 +110,7 @@
 *  P3 - Medium 
 *  P2 - High 
 *  P1 - Critical 
+
 ***
 
 ## User Role
@@ -119,10 +120,10 @@
  
 ### Project Manager/Product Owner
 * Add/remove/update/read user/developer
-* + Triage Man
-* + Developer 
-* + Tester    
-* + End User  
+* (+) Triage Man ACCESS
+* (+) Developer ACCESS
+* (+) Tester ACCESS   
+* (+) End User ACCESS 
 * Future scope: Email/SMS notification to user
  
 ###  Developer level-2) 
@@ -133,8 +134,8 @@
 * Set release version
 * Provide Workaround
 * Add FAQ
-* + Triage Man 
-* + END USER   
+* (+) Triage Man ACCESS
+* (+) END USER ACCESS
  
 ###  Triage Man (basic investigation - level-1) 
 * Assign to a right component
@@ -142,7 +143,7 @@
 * Regression Test & set the version
 * Filter - Duplicate issue, junk reported issue
 * Priority change
-* (+) END USER 
+* (+) END USER ACCESS
  
 ###  Tester 
 * Change the status Fixed - After EB/RC testing (once the issue fixed by developer)
@@ -154,6 +155,7 @@
 * Create issue
 * Search issue ---The issue already exist or not in the BTT
 * View Issue
+* View FAQ
 * Add comment 
 
 ***
@@ -161,8 +163,8 @@
 # Admin Panel
 ### FULL CONTROL 
 * Create/Read/Update/Delete
-* Component/subcomponent
-* User details - PO/TM/dev/tester
+* * Component/subcomponent
+* * User details - PO/TM/dev/tester
 * . . . 
 
 ***
