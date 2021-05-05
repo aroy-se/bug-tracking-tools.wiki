@@ -1,1 +1,0 @@
-file:///C:/Users/royabhix/OneDrive%20-%20Intel%20Corporation/Documents/Altran/Web-Development/_Assignments/49911/POC/POC-Content/btt-ppt-p1.png
