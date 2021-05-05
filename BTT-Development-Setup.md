@@ -1,8 +1,8 @@
 ### Prerequisite
-* Node JS 
-* ReactJS
-* MongoDB
-* IDE: VS Code
+* Install Node JS 
+* Install ReactJS
+* Install MongoDB
+* Install IDE: VS Code
 
 ### Clone the GIT repo for BTT
 Wiki Link: https://github.com/aroy-se/bug-tracking-tools/wiki/Git-Setup-Wiki
