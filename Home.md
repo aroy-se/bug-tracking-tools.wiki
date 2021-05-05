@@ -24,24 +24,19 @@
 
 ***
 
-## Report a bug
-### Create Issue Page 
+## Report a bug Page
+### Pre Issue details
 * Issue type: Bug/enhancement/feature
-* Issue sub-type: Only visible if the bug is crash related
-* Need to provide crash log/ stack trace
-* Reproducible steps
+* Issue sub-type: Crash/Others
 * Affected Component: Component n Sub-component
-* Reporting version (On issue version issue is occurring)
+* Reporting version (On which version issue is occurring)
 * Regression version ---if yes=> last working version? 
-* Severity/Frequency: intermittently/frequently/always
+* Severity/Frequency: Rarely/Intermittently/Always
 * OS: Win/Mac/Lin/Others
 * Browser : Chrome/Firefox/Edge/Safari/Others
- 
-***
-
 ### Bug details 
 * Title/Summary/Synopsis
-* Description - More Info
+* Description
 * Reproducible Steps
 * Expected Output
 * Actual Output
@@ -51,23 +46,16 @@
 * Submitter/Reporter info: 
 * * Name, email-id, Phone No, Company/Self,
 
+***
+
+## Bug List Page
+* view the bug List tabular form  with filter(assigned self/others, component wise, version wise, date wise, etc…)
 
 ***
 
-
-## Bug List
-* For internal User( Admin/PO/dev/tester)
-* * view the bug List tabular form  with filter(assigned self/others, component wise, version wise, date wise, etc…)
-
-***
-
-
-## View Bugs
-### Bug Details 
+## View Bugs Details Page
 * Issue type: Bug/enhancement/feature
 * Issue sub-type: Only visible if the bug is crash related
-* Need to provide crash log/ stack trace
-* Reproducible test
 * Affected Component: Component n Sub-component
 * Reporting version (On which version issue is occurring)
 * Regression version ---if yes=> last working version? 
@@ -78,9 +66,10 @@
 * Assigned To/issue resolver: triage man /developer name
 * Created Date:
 * ETA
-* Release Version:
-* Status: new/in-progress/fixed/rejected/duplicate
-* Duplicate/related: issue link(s)
+* Fix Version:
+* Sate: new/Work-in-progress/Test-in-progress/fixed/rejected/duplicate
+* Resolution: unresolved/assigned/Open/Reopen/Closed
+* Duplicate/similar issue link(s)
 * Title/Summary/Synopsis
 * Description - More Info
 * Reproducible Steps
@@ -116,10 +105,17 @@
 ## User Role
 ###  Admin 
 * Setting & rules
-* * Setting roles to users
+* * Set roles to users
+* * ADD/UPDATE/DELETE/READ User Details
+* (+) PO/PM ACCESS
+* (+) Triage Man ACCESS
+* (+) Developer ACCESS
+* (+) Tester ACCESS   
+* (+) End User ACCESS 
  
 ### Project Manager/Product Owner
-* Add/remove/update/read user/developer
+* Add/remove/update/read -> Component/Subcomponents
+* Add Fix/Release version
 * (+) Triage Man ACCESS
 * (+) Developer ACCESS
 * (+) Tester ACCESS   
