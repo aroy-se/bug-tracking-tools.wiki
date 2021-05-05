@@ -1,6 +1,4 @@
-# Bug dashboard
-
-## Home Page 
+## BTT Home Page 
 * Search box with bug-id/ bug-title
 * Info & link: Report a bug and link
 * Info & link: Request for enhancement/ new feature 
