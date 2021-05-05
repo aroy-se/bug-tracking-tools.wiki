@@ -1,21 +1,26 @@
 ## BTT Home Page 
-* Search box with bug-id/ bug-title
-* Info & link: Report a bug and link
-* Info & link: Request for enhancement/ new feature 
-* Following these steps may resolve the problem
-* * * Use the latest version.(latest product download link)
-* * * Check if the bug is already exist in out bug database.
-* * * Finding a duplicate saves your time and ours, specially if there is a known workaround or fix.
-* Accept Checkbox ->  before submit the issue
+* Homepage-Header 
+* * Brand Icon
+* * Brand Name
+* * Search engine to find bug/s with bug-Id/bug-Title
+* * FAQ Page Link
+* * About page Link
+* * User dropdown list
+* * * User Profile Link
+* * * Registration Link
+* * * Login Link
+* * * Logout Link
+* * * User Dashboard Link
+* * * Bug Dashboard Link
 
-***
-
-# Admin Module
-### FULL CONTROL 
-* Create/Read/Update/Delete
-* Component/subcomponent
-* User details - PO/TM/dev/tester
-* . . . 
+* Homepage-Body
+* * Short Description about BTT 
+* * Notification for release date and version
+* Info & link
+* * * Report a bug 
+* * * request for Enhancement
+* * * Request for a new feature 
+* * * FAQ page 
 
 ***
 
@@ -137,12 +142,12 @@
 * Regression Test & set the version
 * Filter - Duplicate issue, junk reported issue
 * Priority change
-* + END USER 
+* (+) END USER 
  
 ###  Tester 
 * Change the status Fixed - After EB/RC testing (once the issue fixed by developer)
 * Verification 
-* + END USER 
+* (+) END USER 
  
  
 ###  END-USER/Customer - Issue Reporter: 
@@ -153,7 +158,16 @@
 
 ***
 
-# FAQ Module
+# Admin Panel
+### FULL CONTROL 
+* Create/Read/Update/Delete
+* Component/subcomponent
+* User details - PO/TM/dev/tester
+* . . . 
+
+***
+
+# FAQ Page
 ### FAQ / Offline Help:  
 * Add FAQ (Top most frequently fixed issue & common issue)
  
@@ -163,7 +177,7 @@
 
 ***
 
-# About Module
+# About Page
 * Description of Bug Tracking Tools 	
 
 ***
