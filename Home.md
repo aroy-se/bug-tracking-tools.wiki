@@ -25,7 +25,7 @@
 ***
 
 ## Report a bug Page
-### Pre Issue details
+### Pre report details
 * Issue type: Bug/enhancement/feature
 * Issue sub-type: Crash/Others
 * Affected Component: Component n Sub-component
