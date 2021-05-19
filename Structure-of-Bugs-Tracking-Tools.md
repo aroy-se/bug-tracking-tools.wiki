@@ -37,4 +37,4 @@
 * Bug List Page
 * View a Bug - Bug Details Page
 * Update a Bug
-* Delete a Bug by Bug-ID (Pending...)
+* Delete a Bug by Bug-ID
