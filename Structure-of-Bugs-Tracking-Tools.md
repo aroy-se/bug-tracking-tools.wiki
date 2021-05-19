@@ -20,7 +20,7 @@
 * * * For new feature request data: new_feature_request
 * * * For FAQ data: faq_details
 
-## User module[No restriction as of now]
+## User module
 * User Registration
 * User Login
 * User Logout
